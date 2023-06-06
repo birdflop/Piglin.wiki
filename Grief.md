@@ -1,0 +1,6 @@
+If your land has been griefed, don't panic. All grief is easily revertable. Do not attempt to repair the grief yourself as that makes it more difficult for staff. These are the steps to take to recover your build and items:
+1. Claim your land. This will prevent more grief on your land. Land must be claimed in order for staff to rollback grief. For help on claiming, [see this page.](https://www.piglin.org/claims)
+2. [Join the Discord server](https://www.google.com/url?q=https%3A%2F%2Fdiscord.gg%2F43CAGWV&sa=D&sntz=1&usg=AOvVaw0RhBCSHBMIPd8o2pFS8m4l).
+3. Use the Minecraft command <u>/discord link</u> and follow the instructions to link your Minecraft account to Discord.
+4. Create a thread in the #support Discord channel. In the new thread, explain that your land has been griefed and provide the coordinates of the grief. You can obtain your coordinates with the command <u>/coords</u>. It could also be helpful to provide a time interval for when the grief happened, name a few blocks or items that were taken, and name any players who you know were involved. 
+5. Patiently wait for staff to restore the grief. It should take a few hours at most.
