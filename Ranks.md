@@ -14,24 +14,95 @@ Ranks are earned through voting. You can [learn more about voting here](https://
   - noenterplayer
   - allowblockexplosions
 
-Rank | Votes | Homes | ? Style | Flags
--- | -- | -- | -- | --
-Beginner | 0 | 1 | <ul><li>point particle style</li><li>electric spark particle effect</li></ul> | <ul><li>novehicle</li><li>protectnamedmobs</li><li>noenter</li><li>noenterplayer</li><li>allowblockexplosions</li></ul>
-Novice | 5 | 2 | fishing style | <ul><li></li></ul>
-Apprentice | 10 | 3 | arrow style | <ul><li></li></ul>
-Prospect | 25 | 4 | hurt style | <ul><li></li></ul>
-Adept | 50 | 5 | teleport style | <ul><li></li></ul>
-Skilled | 100 | 6 | orbit style | <ul><li></li></ul>
-Expert | 200 | 7 | swords style | <ul><li></li></ul>
-Elite | 300 | 8 | blockplace style | <ul><li></li></ul>
-Veteran  | 400 | 9 | blockbreak style | <ul><li></li></ul>
-Master  | 500 | 10 | companion  | <ul><li></li></ul>
-Legend  | 600 | 11 | halo  | <ul><li></li></ul>
-Myth  | 800 | 12 | feet  | <ul><li></li></ul>
-Immortal  | 1000 | 13 | twin style | <ul><li></li></ul>
-Eternal  | 1200 | 14 | move  | <ul><li></li></ul>
-Divine  | 1400 | 15 | beam  | <ul><li></li></ul>
-Deity | 1600 | 16 | pulse particle | <ul><li></li></ul>
+### Novice
+5 votes
+- 2 homes
+- fishing style
+
+
+### Apprentice
+10 votes
+
+- 3 homes
+- arrow style
+
+### Prospect
+25 votes
+
+- 4 homes
+- hurt style
+
+### Adept
+50 votes
+
+- 5 homes
+- teleport style
+
+### Skilled
+100 votes
+
+- 6 homes
+- orbit style
+
+### Expert
+200 votes
+
+- 7 homes
+- swords style
+
+### Elite
+300 votes
+
+- 8 homes
+- blockplace style
+
+### Veteran
+400 votes
+
+- 9 homes
+- blockbreak style
+
+### Master
+500 votes
+
+- 10 homes
+- companion 
+
+### Legend
+600 votes
+
+- 11 homes
+- halo 
+
+### Myth
+800 votes
+
+- 12 homes
+- feet 
+
+### Immortal
+1000 votes
+
+- 13 homes
+- twin style
+
+### Eternal
+1200 votes
+
+- 14 homes
+- move 
+
+### Divine
+1400 votes
+
+- 15 homes
+- beam 
+
+### Deity
+1600 votes
+
+- 16 homes
+- pulse particle
 
 
 novehicle | nochorusfruit | noelytra | novinegrowth | noblockspread | noleafdecay | noexplosiondamage | nofiredamage | nofalldamage | ownerfly | noplayerdamagebymonster | noitemdamage | ownermemberfly | buyaccesstrust | buycontainertrust | buybuildtrust
