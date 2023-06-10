@@ -1,4 +1,4 @@
-Ranks are earned through voting. You can [learn more about voting here]. You can check your total votes with the Minecraft command /vgui and  use this to calculate how close you are to the next rank.
+Ranks are earned through voting. You can check your total votes with the Minecraft command /vgui and  use this to calculate how close you are to the next rank.
 
 ### Beginner
 - 1 home.
