@@ -1,3 +1,19 @@
+Ranks are earned through voting. You can [learn more about voting here](https://www.piglin.org/vote). You can check your total votes with the Minecraft command /vgui and  use this to calculate how close you are to the next rank.
+
+### Beginner 
+
+0 votes
+
+- 1 home
+- point particle style
+- electric spark particle effect
+- flags
+  - novehicle
+  - protectnamedmobs
+  - noenter
+  - noenterplayer
+  - allowblockexplosions
+
 Rank | Votes | Homes | ? Style | Flags
 -- | -- | -- | -- | --
 Beginner | 0 | 1 | <ul><li>point particle style</li><li>electric spark particle effect</li></ul> | <ul><li>novehicle</li><li>protectnamedmobs</li><li>noenter</li><li>noenterplayer</li><li>allowblockexplosions</li></ul>
