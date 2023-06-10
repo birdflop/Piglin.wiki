@@ -1,3 +1,9 @@
+Rank | Votes | Homes | ? Style | Flags
+-- | -- | -- | -- | --
+Beginner | 0 | 1 | <ul><li>point particle style</li><li>electric spark particle effect</li></ul> | <ul><li>novehicle</li><li>protectnamedmobs</li><li>noenter</li><li>noenterplayer</li><li>allowblockexplosions</li></ul>
+Beginner | 0 | 1 | point particle style | <ul><li></li></ul>
+Beginner | 0 | 1 | point particle style | <ul><li></li></ul>
+
 
 Beginner | Novice | Apprintice | Prospect | Adept | Skilled | Expert | Elite | Veteran | Master | Legend | Myth | Immortal | Eternal | Divine | Deity
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
