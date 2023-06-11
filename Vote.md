@@ -1,10 +1,10 @@
 Vote using the links below or by clicking the links after typing /vote in-game:
 
-- [MCMP](https://www.google.com/url?q=https%3A%2F%2Fbit.ly%2Fpiglinv1&sa=D&sntz=1&usg=AOvVaw2j__qVwUmBYYxM_1u3AhYG) has a daily timer which resets at 12AM eastern time.
-- [MCSL](https://www.google.com/url?q=https%3A%2F%2Fbit.ly%2Fpiglinv2&sa=D&sntz=1&usg=AOvVaw2zdHnzokXFqMhjlAp-qswm) has a daily timer which resets at 6PM eastern time
-- [MCSO](https://www.google.com/url?q=https%3A%2F%2Fbit.ly%2Fpiglinv3&sa=D&sntz=1&usg=AOvVaw071eIRiWMAaHRCI2MH7l7s) has a daily timer which resets at 8PM eastern time.
-- [TOPG] has a 12 hour timer
-- [TMCS](https://www.google.com/url?q=https%3A%2F%2Fbit.ly%2Fpiglinv5&sa=D&sntz=1&usg=AOvVaw1EXryilxbYUXh1TBspCZaj) has a daily timer which resets at 12AM eastern time.
+- [MCMP](https://bit.ly/piglinv1) has a daily timer which resets at 12AM eastern time.
+- [MCSL](https://bit.ly/piglinv2) has a daily timer which resets at 6PM eastern time
+- [MCSO](https://bit.ly/piglinv3) has a daily timer which resets at 8PM eastern time.
+- [TOPG](https://bit.ly/piglinv4) has a 12 hour timer
+- [TMCS](https://bit.ly/piglinv5) has a daily timer which resets at 12AM eastern time.
 
 On each website, fill in your name in the text box, submit the captcha, then submit the vote.  You can once on each website every day.  [Click here to see an example of voting on MCMP](https://www.google.com/url?q=https%3A%2F%2Fimgur.com%2Fa%2FdbJ6F7Y&sa=D&sntz=1&usg=AOvVaw3jWTq7IUsI3mgD_M7K-MFb).
 While in-game, the command /vgui will show you information about your voting status such as when you can vote next, your total number of votes, and the time of your last vote. While on Discord, you can react to the message in #faq for similar information.
