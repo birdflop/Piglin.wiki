@@ -106,6 +106,7 @@ Ranks are earned through voting. You can check your total votes with the Minecra
 - 14 homes
 - Use the move particle style in /pp.
 - Sell access-trust to your claim with /setflag buyaccesstrust.
+- Prevent player damage in your claim with /setflag noplayerdamage.
 
 ### Divine
 1400 votes
