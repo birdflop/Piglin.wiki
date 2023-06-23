@@ -1,0 +1,1 @@
+PvP is disabled by default. If you wish to enable PvP, you can use the command **/pvp toggle**. Both players must enable PvP for you to fight each other.
