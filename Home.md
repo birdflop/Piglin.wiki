@@ -6,11 +6,13 @@ Welcome to the Piglin wiki!
 * [Blocking](https://github.com/birdflop/Piglin/wiki/Blocking)
 * [Claims](https://github.com/birdflop/Piglin/wiki/Claims)
 * [Discord](https://github.com/birdflop/Piglin/wiki/Discord)
+* [Donate](https://piglin.tebex.io)
 * [Farms](https://github.com/birdflop/Piglin/wiki/Farms)
 * [Grief](https://github.com/birdflop/Piglin/wiki/Grief)
 * [Homes](https://github.com/birdflop/Piglin/wiki/Homes)
 * [Inactivity](https://github.com/birdflop/Piglin/wiki/Inactivity)
 * [Lost](https://github.com/birdflop/Piglin/wiki/Lost)
+* [Map](https://map.piglin.org)
 * [Money](https://github.com/birdflop/Piglin/wiki/Money)
 * [PVP](https://github.com/birdflop/Piglin/wiki/PvP)
 * [Ranks](https://github.com/birdflop/Piglin/wiki/Ranks)
@@ -22,3 +24,4 @@ Welcome to the Piglin wiki!
 * [Warps](https://github.com/birdflop/Piglin/wiki/Warps)
 * [Worlds](https://github.com/birdflop/Piglin/wiki/Worlds)
 * [Vote](https://github.com/birdflop/Piglin/wiki/Vote)
+
